@@ -1,0 +1,20 @@
+.sidebar {
+  width: 70px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 0;
+  border-right: 1px solid #ddd;
+}
+
+.logo { font-size: 24px; margin-bottom: 40px; }
+.navLinks { list-style: none; padding: 0; }
+.navItem {
+  font-size: 20px;
+  margin: 25px 0;
+  cursor: pointer;
+  opacity: 0.5;
+  transition: 0.3s;
+}
+.navItem:hover { opacity: 1; color: #5dade2; }
